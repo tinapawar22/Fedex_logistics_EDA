@@ -52,3 +52,7 @@ Seaborn
 plotly
 
 Jupyter Notebook
+
+
+power bi
+ 
